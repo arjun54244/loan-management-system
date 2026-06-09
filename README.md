@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="https://raw.githubusercontent.com/arjun54244/loan-management-system/main/image.png" alt="Loan Management System" width="100%">
+</p>
+
 # Loan Management System
 
 A Loan Management System built with Laravel 13, Livewire 4, Flux UI, and Fortify.
