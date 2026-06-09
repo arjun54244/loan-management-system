@@ -1,0 +1,3 @@
+<x-settings.frontend title="Apply Loan">
+    ...
+</x-settings.frontend>
